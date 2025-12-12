@@ -8,8 +8,8 @@
 // mod day8;
 // mod day9;
 // mod day10;
-mod day11;
-// mod day12;
+// mod day11;
+mod day12;
 
 fn main() {
     println!("Advent of Code 2025");
@@ -35,8 +35,8 @@ fn main() {
     // day9::part2::solve();
     // day10::part1::solve();
     // day10::part2::solve();
-    day11::part1::solve();
-    day11::part2::solve();
-//     day12::part1::solve();
-//     day12::part2::solve();
+    // day11::part1::solve();
+    // day11::part2::solve();
+    day12::part1::solve();
+    day12::part2::solve();
 }
